@@ -30,13 +30,6 @@
 - **Before**: 존재 확인 SELECT → DELETE/UPDATE
 - **After**: `delete ... where ...` / `update ... where ...`
   - 쿼리 1회로 단축 가능
-
----
-# ForDay API Query Optimization Wiki (Full)
-
-> ✅ 목표: “로그 기반으로 어떤 최적화를 했고, 왜 빨라졌는지”를 **Before/After/표/적용패턴**까지 한 문서로 정리  
-> ✅ 원칙: **중복 조회 제거 / 불필요 JOIN 제거 / 권한검증 DB로 내리기 / Projection(DTO)로 오버페칭 제거 / No-Offset / Zero Sort / Bulk DML**
-
 ---
 
 ## 1) 홈 대시보드 조회
