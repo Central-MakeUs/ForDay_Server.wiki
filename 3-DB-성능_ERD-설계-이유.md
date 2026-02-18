@@ -1,4 +1,4 @@
-# ERD 설계 이유 요약
+# ERD 설계 
 <img width="778" alt="erd" src="https://github.com/user-attachments/assets/aa59c1b5-72de-4348-bc24-fe61bc052313" />
 
 - **app_version**
