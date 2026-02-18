@@ -1,9 +1,4 @@
-# ForDay Query Optimization Playbook (GitHub Wiki)
-
-> 이 문서는 홈/취미/피드/기록/리액션/스크랩 관련 API에서 발생한 **중복 조회, 오버페칭, 불필요 JOIN, 비효율 페이징/정렬, 불필요 SELECT 후 DML**을 제거한 최적화 전략을 정리한다.  
-> 로그 기반으로 **개선 전/후 쿼리 형태**, **핵심 변경점**, **효과**를 표로 비교한다.
-
----
+# ForDay Query Optimization 
 
 ## 0) 공통 최적화 원칙 (Global Rules)
 
