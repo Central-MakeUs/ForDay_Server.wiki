@@ -41,7 +41,8 @@
 <details>
   <summary>AI</summary>
   <ul>
-    <li><a href="./2-기능_AI_FastAPI-연동">FastAPI 연동</a></li>
+    <li><a href="./2-기능_AI_FastAPI-설계">FastAPI 설계</a></li>
+<li><a href="./2-기능_AI_FastAPI-연동">FastAPI 연동</a></li>
     <li><a href="./2-기능_AI_사용자-데이터-사용-전략">사용자 데이터 사용 전략</a></li>
   </ul>
 </details>
