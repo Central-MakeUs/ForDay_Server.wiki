@@ -71,9 +71,7 @@
 <h2>🧠 6. 기술 의사결정 로그</h2>
 <ul>
   <li><a href="./6-의사결정_Redis-도입-이유">Redis 도입 이유</a></li>
-  <li><a href="./6-의사결정_Cursor-pagination-선택-이유">Cursor pagination 선택 이유</a></li>
   <li><a href="./6-의사결정_강제-업데이트-정책">강제 업데이트 정책</a></li>
-  <li><a href="./6-의사결정_API-버전-관리-방식">API 버전 관리 방식</a></li>
 </ul>
 
 <h2>📈 7. 회고록</h2>
