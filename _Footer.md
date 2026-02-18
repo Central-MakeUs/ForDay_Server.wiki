@@ -1,5 +1,3 @@
----
-
 ## Project Status
 Active Development
 
