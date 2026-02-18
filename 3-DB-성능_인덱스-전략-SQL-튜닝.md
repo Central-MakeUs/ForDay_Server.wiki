@@ -1,6 +1,6 @@
 # 🚀 인덱스 최적화 분석 결과 요약
 
-## 자세한 실행 계획 분석 내용은 ➡️ [SQL 성능 최적화 분석 노션 페이지](https://www.notion.so/SQL-303f769b856680e8b651d42fd50655a7?source=copy_link)
+### 🌟 자세한 실행 계획 분석 내용은 ➡️ [SQL 성능 최적화 분석 노션 페이지](https://www.notion.so/SQL-303f769b856680e8b651d42fd50655a7?source=copy_link)
 
 이번 성능 개선의 핵심은 **복합 인덱스 구성을 통한 정렬(Sort) 비용 제거**와 **데이터 스캔 효율화**입니다.
 
