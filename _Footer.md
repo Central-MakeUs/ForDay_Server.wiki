@@ -5,7 +5,7 @@ Active Development
 Helping users stick to their hobbies with AI recommendations and sticker rewards.
 
 ## Author
-GitHub: https://github.com/HamJinad  
+GitHub: https://github.com/HamJina
 Email: hamjina61@gmail.com
 
 ## License
