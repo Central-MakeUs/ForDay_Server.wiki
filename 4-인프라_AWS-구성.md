@@ -1,5 +1,5 @@
 # AWS 인프라 구성 아키텍처
-<img width="928" height="450" alt="image" src="https://github.com/user-attachments/assets/19b3be19-6e99-4367-8d7f-45c39e12edc6" />
+<img width="928" alt="image" src="https://github.com/user-attachments/assets/19b3be19-6e99-4367-8d7f-45c39e12edc6" />
 
 본 서비스는 단일 VPC 내부에서 애플리케이션 실행, 배포 자동화, 스토리지, 캐시, 모니터링을 통합 운영하는 구조로 설계되었다.  
 핵심 목표는 **간단한 운영 + 무중단 배포 + 비용 절감 + 확장 가능성 확보**이다.
