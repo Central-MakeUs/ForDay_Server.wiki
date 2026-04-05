@@ -120,19 +120,21 @@ public interface ActivityRecordReactionCountRepository extends JpaRepository<Act
 ---
 
 ## 4. 데이터 흐름 요약
+```
 사용자 반응 요청
-│
-▼
+      │
+      ▼
 @Transactional 시작
-│
-├─ 1. ActivityRecordReaction 엔티티 저장 (INSERT)
-│
-├─ 2. record_reaction_count UPDATE (비관적 락)
-│       │
-│       └─ result == 0 이면 → 초기 레코드 INSERT
-│
-▼
+      │
+      ├─ 1. ActivityRecordReaction 엔티티 저장 (INSERT)
+      │
+      ├─ 2. record_reaction_count UPDATE (비관적 락)
+      │       │
+      │       └─ result == 0 이면 → 초기 레코드 INSERT
+      │
+      ▼
 트랜잭션 커밋 → 반응 목록 & 반응 수 동시 확정
+```
 ---
 
 ## 5. 설계 결정 요약
