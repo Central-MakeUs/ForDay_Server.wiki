@@ -90,10 +90,3 @@
     <li><a href="./7-회고_기술_다시-한다면">다시 한다면?</a></li>
   </ul>
 </details>
-
-<details>
-  <summary>제품 회고</summary>
-  <ul>
-    <li><a href="./7-회고_제품_방향-수정">서비스 방향 수정</a></li>
-  </ul>
-</details>
