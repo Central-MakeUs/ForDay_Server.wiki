@@ -63,7 +63,6 @@ dstKey = srcKey.replace('/temp/', '/resized/')
 
 목적:
 - 화면 목적에 맞는 최소 용량 제공
-- CDN/트래픽 최적화
 - 서버/클라에서 리사이즈 로직 제거
 
 ---
